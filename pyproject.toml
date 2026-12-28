@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pydantic-ai-tribunl"
+version = "0.1.0"
+description = "PydanticAI adapter for Tribunl: typed tools, Precedent check before submit, independent TEE complete/reject verdict in the output validation loop before pay or release, Runtime Guard, reputation and badge lookup"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{ name = "Tribunl", email = "thecapitalmatrixsystems@gmail.com" }]
+keywords = ["pydantic-ai", "pydanticai", "tribunl", "evaluation", "verdict", "precedent", "output-validator", "pay-on-complete"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Operating System :: OS Independent",
+]
+# Verified Dec 27, 2026 against installed pydantic-ai 2.84.0 and
+# tribunl 0.4.0 with mocks only.
+dependencies = [
+    "pydantic-ai>=2,<3",
+    "tribunl>=0.4.0",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[project.urls]
+Homepage = "https://thetribunl.com"
+Documentation = "https://thetribunl.com/docs/"
+
+[tool.setuptools.packages.find]
+include = ["pydantic_ai_tribunl*"]
+
+[tool.setuptools.package-data]
+pydantic_ai_tribunl = ["py.typed"]
