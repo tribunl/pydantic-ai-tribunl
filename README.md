@@ -143,6 +143,9 @@ adapter = TribunlAdapter(
 - Runtime Guard is advisory. Your code decides whether to execute,
   and only on `allowed: true` plus your own policy.
 
+If Tribunl is useful to your agents, a [star](https://github.com/tribunl/pydantic-ai-tribunl) helps other developers find it.
+
 ## License
 
 MIT. Homepage: https://thetribunl.com
+
